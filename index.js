@@ -12,7 +12,7 @@ let cardsEl = document.getElementById("cards-el");
 
 function getRandomCard(){
 
-    return 7;
+    return 2;
 }
 
 function startGame() {
