@@ -1,2 +1,0 @@
-.filetobeignoredone.txt
-.filetobeignoredtwo.txt
